@@ -51,7 +51,7 @@ All workflow improvements have been implemented to make your release process mor
 - Version: 0.156.0
 - Status: success
 - PyPI: https://pypi.org/project/uk-bin-collection/0.156.0/
-- GitHub Release: https://github.com/robbrad/UKBinCollectionData/releases/tag/0.156.0
+- GitHub Release: https://github.com/uberjew666/UKBinCollectionData/releases/tag/0.156.0
 
 ✅ Release published successfully!
 ```
@@ -79,7 +79,7 @@ All workflow improvements have been implemented to make your release process mor
 ✅ **Detailed Summary** - Shows what was done and next steps
 
 ### How to Use:
-1. Go to: https://github.com/robbrad/UKBinCollectionData/actions/workflows/rollback-release.yml
+1. Go to: https://github.com/uberjew666/UKBinCollectionData/actions/workflows/rollback-release.yml
 2. Click "Run workflow"
 3. Enter version to rollback (e.g., `0.155.0`)
 4. Optionally check "Also yank from PyPI"

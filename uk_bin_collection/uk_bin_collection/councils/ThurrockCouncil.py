@@ -9,7 +9,7 @@ BASE_URL = "https://www.thurrock.gov.uk/household-bin-collection-days"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 
 HEADERS = {
-    "User-Agent": "UKBinCollectionData/1.0 (+https://github.com/robbrad/UKBinCollectionData)"
+    "User-Agent": "UKBinCollectionData/1.0 (+https://github.com/uberjew666/UKBinCollectionData)"
 }
 
 LETTERS = list("ABCDEFGHIJKLMNOPQRSTUVWY")

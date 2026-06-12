@@ -87,7 +87,7 @@ This script will:
 
 If you encounter compatibility issues:
 
-1. Check the [GitHub Issues](https://github.com/robbrad/UKBinCollectionData/issues)
+1. Check the [GitHub Issues](https://github.com/uberjew666/UKBinCollectionData/issues)
 2. Run the compatibility checker: `python scripts/check_ha_compatibility.py`
 3. Post in the [Home Assistant Community Thread](https://community.home-assistant.io/t/bin-waste-collection/55451)
 4. Create a new issue with:

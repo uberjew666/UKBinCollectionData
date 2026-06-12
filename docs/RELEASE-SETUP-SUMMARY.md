@@ -12,7 +12,7 @@ Follow the detailed guide: [GitHub App Setup Guide](./github-app-setup.md)
 1. Go to https://github.com/settings/apps/new
 2. Fill in:
    - Name: `UKBinCollection Release Bot` (or similar unique name)
-   - Homepage: `https://github.com/robbrad/UKBinCollectionData`
+   - Homepage: `https://github.com/uberjew666/UKBinCollectionData`
    - Uncheck "Webhook Active"
    - Permissions: **Contents** = Read and write
 3. Click "Create GitHub App"
@@ -21,7 +21,7 @@ Follow the detailed guide: [GitHub App Setup Guide](./github-app-setup.md)
 
 ### 2. Add Secrets to Repository (2 minutes)
 
-Go to: https://github.com/robbrad/UKBinCollectionData/settings/secrets/actions
+Go to: https://github.com/uberjew666/UKBinCollectionData/settings/secrets/actions
 
 Add two secrets:
 
@@ -54,7 +54,7 @@ Add two secrets:
    - Release workflow should publish to PyPI
 
 5. Verify:
-   - Check https://github.com/robbrad/UKBinCollectionData/releases
+   - Check https://github.com/uberjew666/UKBinCollectionData/releases
    - Check https://pypi.org/project/uk-bin-collection/
 
 ## What Changed

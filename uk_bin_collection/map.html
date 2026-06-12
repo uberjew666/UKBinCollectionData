@@ -46,7 +46,7 @@
 
       for (const [moduleName, entry] of Object.entries(integrationData)) {
         const wikiName = entry.wiki_name || moduleName;
-        const wikiUrl = `https://github.com/robbrad/UKBinCollectionData/wiki/Councils#${slugify(wikiName)}`;
+        const wikiUrl = `https://github.com/uberjew666/UKBinCollectionData/wiki/Councils#${slugify(wikiName)}`;
 
         const raw = testResults[normalizeKey(moduleName)] || null;
         const testResult = (typeof raw === 'object' && raw !== null) ? raw : { status: raw };

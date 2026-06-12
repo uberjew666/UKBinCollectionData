@@ -15,7 +15,7 @@ Rollback a release if:
 ### Using the Rollback Workflow
 
 1. **Go to GitHub Actions:**
-   - https://github.com/robbrad/UKBinCollectionData/actions/workflows/rollback-release.yml
+   - https://github.com/uberjew666/UKBinCollectionData/actions/workflows/rollback-release.yml
 
 2. **Click "Run workflow"**
 
@@ -52,7 +52,7 @@ If you prefer to do it manually or the workflow fails:
 gh release delete 0.155.0 --yes
 
 # Or via web interface:
-# Go to: https://github.com/robbrad/UKBinCollectionData/releases
+# Go to: https://github.com/uberjew666/UKBinCollectionData/releases
 # Find the release, click "Delete"
 ```
 
@@ -164,7 +164,7 @@ All of these are already configured for your bump and release workflows.
 
 ### "Release not found"
 - Check the version number is correct
-- Verify the release exists at: https://github.com/robbrad/UKBinCollectionData/releases
+- Verify the release exists at: https://github.com/uberjew666/UKBinCollectionData/releases
 
 ### "Permission denied" when deleting tag
 - Verify `DEPLOY_KEY` secret is set correctly

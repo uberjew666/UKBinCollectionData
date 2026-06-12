@@ -8,7 +8,7 @@ Use this checklist to verify your simplified release workflow is properly config
 - [ ] Create a GitHub App
   - Go to: https://github.com/settings/apps/new
   - Name: `UKBinCollection Release Bot` (must be unique)
-  - Homepage URL: `https://github.com/robbrad/UKBinCollectionData`
+  - Homepage URL: `https://github.com/uberjew666/UKBinCollectionData`
   - Uncheck "Active" under Webhook
   - Repository permissions:
     - **Contents**: Read and write
@@ -47,7 +47,7 @@ Use this checklist to verify your simplified release workflow is properly config
 
 - [ ] `CODECOV_TOKEN` is set (optional)
   - Path: Settings → Secrets and variables → Actions → Repository secrets
-  - Get from: https://codecov.io/gh/robbrad/UKBinCollectionData/settings
+  - Get from: https://codecov.io/gh/uberjew666/UKBinCollectionData/settings
   - Test: Should allow uploading coverage reports
 
 ### Branch Protection Rules
@@ -164,7 +164,7 @@ Use this checklist to verify your simplified release workflow is properly config
 
 ### Verification
 - [ ] Check GitHub releases page
-  - URL: https://github.com/robbrad/UKBinCollectionData/releases
+  - URL: https://github.com/uberjew666/UKBinCollectionData/releases
   - Latest release should be visible
   - Release notes should be auto-generated
   - Build artifacts should be attached

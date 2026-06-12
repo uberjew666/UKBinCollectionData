@@ -23,7 +23,7 @@ body:
         label: Verification
         description: 'Please verify that you''ve followed these steps:'
         options:
-          - label: I searched for similar issues at https://github.com/robbrad/UKBinCollectionData/issues?q=is:issue and found no duplicates
+          - label: I searched for similar issues at https://github.com/uberjew666/UKBinCollectionData/issues?q=is:issue and found no duplicates
             required: true
           - label: I have checked my address/postcode/UPRN works on the council's website
             required: true

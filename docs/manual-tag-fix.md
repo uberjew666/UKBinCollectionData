@@ -21,8 +21,8 @@ Since the tag wasn't pushed, you need to manually create and push it to trigger 
    ```
 
 4. **Verify:**
-   - Check tags: https://github.com/robbrad/UKBinCollectionData/tags
-   - Watch the release workflow: https://github.com/robbrad/UKBinCollectionData/actions
+   - Check tags: https://github.com/uberjew666/UKBinCollectionData/tags
+   - Watch the release workflow: https://github.com/uberjew666/UKBinCollectionData/actions
 
 ## What Was Fixed
 

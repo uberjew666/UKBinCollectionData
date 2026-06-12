@@ -10,7 +10,7 @@ DIRECTORY_RECORD = "https://www.edinburgh.gov.uk/directory-record"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 
 HEADERS = {
-    "User-Agent": "UKBinCollectionData/1.0 (+https://github.com/robbrad/UKBinCollectionData)"
+    "User-Agent": "UKBinCollectionData/1.0 (+https://github.com/uberjew666/UKBinCollectionData)"
 }
 
 CALENDAR_CODES = {

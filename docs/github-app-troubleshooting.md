@@ -16,7 +16,7 @@ If you're getting this error, the GitHub App isn't properly configured to bypass
 
 ### Step 2: Configure Branch Protection
 
-Go to: https://github.com/robbrad/UKBinCollectionData/settings/branches
+Go to: https://github.com/uberjew666/UKBinCollectionData/settings/branches
 
 Click "Edit" on your `master` branch protection rule.
 
@@ -60,7 +60,7 @@ Go to your app settings: https://github.com/settings/apps
 
 Verify secrets are set correctly:
 
-1. Go to: https://github.com/robbrad/UKBinCollectionData/settings/secrets/actions
+1. Go to: https://github.com/uberjew666/UKBinCollectionData/settings/secrets/actions
 2. Verify `APP_ID` exists
 3. Verify `APP_PRIVATE_KEY` exists
 4. The private key should include:

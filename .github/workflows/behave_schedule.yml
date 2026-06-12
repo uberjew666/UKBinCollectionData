@@ -88,7 +88,7 @@ jobs:
 
       - name: Check Parity of Councils / input.json / Feature file
         run: |
-          repo=${{ github.event.pull_request.head.repo.full_name || 'robbrad/UKBinCollectionData' }}
+          repo=${{ github.event.pull_request.head.repo.full_name || 'uberjew666/UKBinCollectionData' }}
           branch=${{ github.event.pull_request.head.ref || 'master' }}
           make parity-check repo=$repo branch=$branch
 

@@ -21,7 +21,7 @@ This guide walks you through creating and configuring a GitHub App to allow the 
 2. **Fill in the basic information:**
    - **GitHub App name**: `UKBinCollection Release Bot` (must be globally unique)
      - If taken, try: `UKBinCollection-Release-Bot-YourUsername`
-   - **Homepage URL**: `https://github.com/robbrad/UKBinCollectionData`
+   - **Homepage URL**: `https://github.com/uberjew666/UKBinCollectionData`
    - **Description** (optional): `Automated release workflow for UK Bin Collection Data`
 
 3. **Configure webhook:**
@@ -76,7 +76,7 @@ You need two pieces of information:
 
 ### Step 5: Add Secrets to Repository
 
-1. Go to your repository: https://github.com/robbrad/UKBinCollectionData
+1. Go to your repository: https://github.com/uberjew666/UKBinCollectionData
 2. Navigate to: **Settings → Secrets and variables → Actions**
 3. Click **"New repository secret"**
 

@@ -16,7 +16,7 @@ This creates two files:
 
 ## Step 2: Add Public Key to Repository
 
-1. Go to: https://github.com/robbrad/UKBinCollectionData/settings/keys
+1. Go to: https://github.com/uberjew666/UKBinCollectionData/settings/keys
 
 2. Click **"Add deploy key"**
 
@@ -29,7 +29,7 @@ This creates two files:
 
 ## Step 3: Add Private Key as Secret
 
-1. Go to: https://github.com/robbrad/UKBinCollectionData/settings/secrets/actions
+1. Go to: https://github.com/uberjew666/UKBinCollectionData/settings/secrets/actions
 
 2. Click **"New repository secret"**
 
@@ -43,7 +43,7 @@ This creates two files:
 
 Deploy keys with write access can bypass branch protection automatically, but you need to ensure:
 
-1. Go to: https://github.com/robbrad/UKBinCollectionData/settings/branch_protection_rules
+1. Go to: https://github.com/uberjew666/UKBinCollectionData/settings/branch_protection_rules
 
 2. Edit your master branch rule
 

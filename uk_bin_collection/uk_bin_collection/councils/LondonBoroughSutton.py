@@ -42,7 +42,7 @@ class CouncilClass(AbstractGetBinDataClass):
         s = requests.Session()
         s.headers.update(
             {
-                "User-Agent": "uk-bin-collection/1.0 (+https://github.com/robbrad/UKBinCollectionData)",
+                "User-Agent": "uk-bin-collection/1.0 (+https://github.com/uberjew666/UKBinCollectionData)",
                 "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
                 "Connection": "close",
             }

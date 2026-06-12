@@ -94,7 +94,7 @@
     ┌───────────────────────────────────────────────────────────┐
     │  Release Complete! ✓                                      │
     │                                                            │
-    │  - GitHub Release: github.com/robbrad/.../releases       │
+    │  - GitHub Release: github.com/uberjew666/.../releases       │
     │  - PyPI Package: pypi.org/project/uk-bin-collection      │
     │  - HACS Update: Available to Home Assistant users        │
     └───────────────────────────────────────────────────────────┘
